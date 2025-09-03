@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "180523850410",
+    "project_id": "fir-g3-45f86",
+    "storage_bucket": "fir-g3-45f86.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:180523850410:android:fcd2b75cbe260acd7eced3",
+        "android_client_info": {
+          "package_name": "com.example.untitled23firebase_g3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS9d6KOTQ1ZbuBD9Ik0ota4kl-8jiqzzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
